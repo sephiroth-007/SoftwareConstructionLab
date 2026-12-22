@@ -13,3 +13,7 @@ if __name__ == "__main__":
 
 def subtract(a, b):
     return a - b
+
+
+def subtract(a, b):
+    return a - b
